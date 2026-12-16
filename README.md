@@ -5,8 +5,7 @@ A native Arc-style browser for Windows 11, with ad and tracker blocking built in
 ## Install
 
 Download `edith.exe` from the [latest release](../../releases/latest) and run it. It needs the
-WebView2 runtime, which ships with Windows 11. The file is not code-signed, so Windows may ask
-for confirmation the first time.
+WebView2 runtime, which ships with Windows 11. The file is code-signed.
 
 ## Updates
 
